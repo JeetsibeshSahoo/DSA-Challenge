@@ -1034,3 +1034,50 @@ print("All possible combinations: ")
 
 for combination in result:
     print(combination)
+
+
+#     current = []
+
+#     def backtrack(start):
+#         if len(current) == k:
+#             result.append(current.copy())
+#             return
+
+#         for i in range(start, n + 1):
+#             current.append(i)
+
+#             backtrack(i + 1)
+
+#             current.pop()
+
+#     backtrack(1)
+
+#     return result
+
+# n = int(input("Enter n: "))
+# k = int(input("Enter k: "))
+
+# result = combine(n, k)
+
+# print("All possible combinations: ")
+
+# for combination in result:
+#     print(combination)
+
+
+
+# Using built-in keyword
+from itertools import combinations
+
+def combine(n, k):
+    return [list(c) for c in combinations(range(1, n + 1), k)]
+
+n = int(input("Enter n: "))
+k = int(input("Enter k: "))
+
+result = combine(n, k)
+
+print("All possible combinations: ")
+
+for combination in result:
+    print(combination)
