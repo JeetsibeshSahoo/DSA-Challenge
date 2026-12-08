@@ -668,3 +668,48 @@
 
 # print("Unique Permutations:")
 # print(result)
+
+
+# Q-1 -: Two SUM (without built-in use)
+
+# n = int(input())
+
+# arr = []  # arr = [1,4,4,5,7]
+# for i in range(n):
+#     arr.append(int(input()))
+
+# target = int(input())
+
+# found = False
+
+# for i in range(n):
+#     for j in range(i+1, n):
+#         if arr[i] + arr[j] == target:
+#             print(i, j)
+#             found = True
+#             break
+
+#     if found:
+#         break
+
+
+
+# Two SUM (using built-in keyword)
+# n = int(input())
+
+# arr = []
+# for i in range(n):
+#     arr.append(int(input()))
+
+# target = int(input())
+
+# seen = {}
+
+# for i in range(n):
+#     required = target - arr[i]
+
+#     if required in seen:
+#         print(seen[required], i)
+#         break
+
+#     seen[arr[i]] = i
