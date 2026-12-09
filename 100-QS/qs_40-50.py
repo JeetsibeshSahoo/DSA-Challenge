@@ -713,3 +713,56 @@
 #         break
 
 #     seen[arr[i]] = i
+
+
+# Q-2 -: Palindrome Number -: Given an integer x, return true if x is a palindrome, and false otherwise. (without built-in use)
+# x = int(input())
+
+# if x < 0:
+#     print("False")
+# else:
+#     original = x
+#     reversed = 0
+
+#     while x > 0:
+#         digit = x % 10
+#         reversed = reversed * 10 + digit
+#         x = x // 10
+
+#     if original == reversed:
+#         print("True")
+#     else:
+#         print("False")
+
+
+# Using Built-in keyword
+# x = int(input())
+
+# if x < 0:
+#     print("False")
+# else:
+#     s = str(x)
+#     if s == s[::-1]:
+#         print("True")
+#     else:
+#         print("False")
+
+
+# Leetcode Optimize one
+# x = int(input())
+
+# if x < 0:
+#     print("False")
+
+# if x % 10 == 0 and x != 0:
+#     print("False")
+
+# reversed_half = 0
+
+# while x > reversed_half:
+#     reversed_half = reversed_half * 10 + x % 10
+#     x //= 10
+# if x == reversed_half or x == reversed_half // 10:
+#     print("True")
+
+# ++++++++++++++++++++++++++++++++++++++++++++++
