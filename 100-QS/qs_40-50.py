@@ -766,3 +766,61 @@
 #     print("True")
 
 # ++++++++++++++++++++++++++++++++++++++++++++++
+
+# Q-3 -: Remove Duplicates from Sorted Array (Without using Built-in keyword)
+# n = int(input())
+
+# arr = []
+# for i in range(n):
+#     arr.append(int(input()))
+
+# if n == 0:
+#     print(0)
+# else :
+#     k = 1
+#     for i in range(1, n):
+#         if arr[i] != arr[k-1]:
+#             arr[k] = arr[i]
+#             k += 1
+#     print(k)
+
+#     for i in range(k):
+#         print(arr[i], end=" ")
+
+# Using Built-in keyword
+# n = int(input())
+
+# arr = []
+# for i in range(n):
+#     arr.append(int(input()))
+
+# unique = []
+# for i in range(n):
+#     if i == 0 or arr[i] != arr[i-1]:
+#         unique.append(arr[i])
+
+# print(len(unique))
+
+# for i in range(len(unique)):
+#     print(unique[i], end=" ")
+
+
+# Leetcode optimized one
+# n = int(input())
+
+# arr = []
+# for i in range(n):
+#     arr.append(int(input()))
+
+# k = 1
+
+# for i in range(1, len(arr)):
+#     if arr[i] != arr[k-1]:
+#         arr[k] = arr[i]
+#         k += 1
+
+# print(k)
+# for i in range(k):
+#     print(arr[i], end=" ")
+
+# +++++++++++++++++++++++++++++++++++++++
