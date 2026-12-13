@@ -971,3 +971,39 @@
 # print(sign * reverse)
 
 # +++++++++++++++++++++++++++++++++
+
+# Q-6 -: Find the Index of the First Occurrence in a String
+# Without using built-in keyword
+
+# hystack = input()
+# needle = input()
+
+# n = len(hystack)
+# m = len(needle)
+
+# index = -1
+
+# for i in range(n - m + 1):
+#     found = True
+
+#     for j in range(m):
+#         if hystack[i + j] != needle[j]:
+#             found = False
+#             break
+
+#     if found:
+#         index = i
+#         break
+
+# print(index)
+
+
+# Using built-in keyword
+# hystack = input()
+# needle = input()
+
+# index = hystack.find(needle)
+# print(index)
+
+
+# ++++++++++++++++++++++++++++++++++++
