@@ -1152,3 +1152,31 @@
 #         max_length = length
 
 # print(max_length)
+
+# +++++++++++++++++++++++++++++++++++++
+# Q-9 -: Power of Two
+# Without using built-in keyword
+
+# n = int(input())
+
+# if n <= 0:
+#     print("False")
+# else:
+#     while n % 2 == 0:
+#         n = n // 2
+
+#     if n == 1:
+#         print("True")
+#     else:
+#         print("False")
+
+
+# Using built-in keyword
+# n = int(input())
+
+# if n > 0 and bin(n).count("1") == 1:
+#     print("True")
+# else:
+#     print("False")
+
+# +++++++++++++++++++++++++++++++++++++++++++
