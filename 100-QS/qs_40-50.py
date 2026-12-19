@@ -1338,3 +1338,89 @@ print(total)
 
 
 # ++++++++++++++++++++++++++++++++++++++++++++
+
+# Q-12 -: Container With Most Water
+# Without using built-in keyword
+
+# n = int(input("Enter the number of heights: "))
+
+# height = list(map(int, input("Enter the heights: ").split()))
+
+# left = 0
+# right = n - 1
+# max_area = 0
+
+# while left < right:
+#     width = right - left
+
+#     if height[left] < height[right]:
+#         shorter_height = height[left]
+#     else:
+#         shorter_height = height[right]
+
+#     current_area = shorter_height * width
+
+#     if current_area > max_area:
+#         max_area = current_area
+
+#     if height[left] < height[right]:
+#         left += 1
+#     else:
+#         right -= 1
+
+# print(max_area)
+
+
+
+# Using built-in keyword
+# n = int(input("Enter the number of heights: "))
+
+# height = list(map(int, input("Enter the heights: ").split()))
+
+# left = 0
+# right = n - 1
+# max_area = 0
+
+# while left < right:
+
+#     width = right - left
+
+#     current_area = min(height[left], height[right]) * width
+
+#     max_area = max(max_area, current_area)
+
+#     if height[left] < height[right]:
+#         left += 1
+#     else:
+#         right -= 1
+
+# print(max_area)
+
+
+# Optimized code for leetcode
+
+# n = int(input("Enter the number of heights: "))
+
+# height = list(map(int, input("Enter the heights: ").split()))
+
+# left = 0
+# right = n - 1
+# max_water = 0
+
+# while left < right:
+#     width = right - left
+
+#     if height[left] < height[right]:
+#         area = height[left] * width
+#         left += 1
+#     else:
+#         area = height[right] * width
+#         right -= 1
+
+#     if area > max_water:
+#         max_water = area
+
+# print(max_water)
+
+
+# ++++++++++++++++++++++++++++++
