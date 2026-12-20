@@ -1424,3 +1424,51 @@ print(total)
 
 
 # ++++++++++++++++++++++++++++++
+
+
+# Q-13 -: Length of Last Word
+# Without using built-in keyword
+
+# s = input()
+
+# i = len(s) - 1
+# length = 0
+
+# while i >= 0 and s[i] == " ":
+#     i -= 1
+
+# while i >= 0 and s[i] != " ":
+#     length += 1
+#     i -= 1
+
+# print(length) 
+
+
+# Using built-in keyword
+# s = input()
+
+# words = s.split()
+
+# if len(words) == 0:
+#     print(0)
+# else:
+#     print(len(words[-1]))
+
+
+# Optimized code for LeetCode
+# s = input()
+
+# i = len(s) - 1
+
+# while s[i] == ' ':
+#     i -= 1
+
+# length = 0
+
+# while i >= 0 and s[i] != ' ':
+#     length += 1
+#     i -= 1
+
+# print(length)
+
+# +++++++++++++++++++++++++++++++++++++
