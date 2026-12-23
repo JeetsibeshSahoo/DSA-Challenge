@@ -1636,3 +1636,105 @@ print(total)
 
 
 # +++++++++++++++++++++++++++++++++++++++
+
+# Q-16 -: Integer to Roman
+# Without using built-in 
+
+# num = int(input("Enter the integer: "))
+
+# roman = ""
+
+
+# thousands = num // 1000
+
+# for i in range(thousands):
+#     roman = roman + "M"
+
+
+# hundreds = (num // 100) % 10
+
+# if hundreds == 9:
+#     roman = roman + "CM"
+# elif hundreds >= 5:
+#     roman = roman + "D"
+#     for i in range(hundreds - 5):
+#         roman = roman + "C"
+# elif hundreds == 4:
+#     roman = roman + "CD"
+# else:
+#     for i in range(hundreds):
+#         roman = roman + "C"
+
+
+# tens = (num // 10) % 10
+
+# if tens == 9:
+#     roman = roman + "XC"
+# elif tens >= 5:
+#     roman = roman + "L"
+#     for i in range(tens - 5):
+#         roman = roman + "X"
+# elif tens == 4:
+#     roman = roman + "XL"
+# else:
+#     for i in range(tens):
+#         roman = roman + "X"
+
+
+# ones = num % 10
+
+# if ones == 9:
+#     roman = roman + "IX"
+# elif ones >= 5:
+#     roman = roman + "V"
+#     for i in range(ones - 5):
+#         roman = roman + "I"
+# elif ones == 4:
+#     roman = roman + "IV"
+# else:
+#     for i in range(ones):
+#         roman = roman + "I"
+
+# print(roman)
+
+
+# Using built-in keyword
+# num = int(input("Enter the integer: "))
+
+# values = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1]
+# symbols = ["M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"]
+
+# roman = ""
+
+# for i in range(len(values)):
+#     while num >= values[i]:
+#         roman = roman + symbols[i]
+#         num = num - values[i]
+
+# print(roman)
+
+# Optimized code for leetcode
+# num = int(input("Enter the integer: "))
+
+# values = [
+#     1000, 900, 500, 400,
+#     100, 90, 50, 40,
+#     10, 9, 5, 4, 1
+# ]
+
+# symbols = [
+#     "M", "CM", "D", "CD",
+#     "C", "XC", "L", "XL",
+#     "X", "IX", "V", "IV", "I"
+# ]
+
+# result = []
+
+# for i in range(len(values)):
+#     while num >= values[i]:
+#         result.append(symbols[i])
+#         num -= values[i]
+
+# print("".join(result))
+
+# +++++++++++++++++++++++++++++++++++++++++
