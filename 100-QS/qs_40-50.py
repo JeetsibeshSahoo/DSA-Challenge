@@ -1806,3 +1806,39 @@ print(total)
 
 
 # +++++++++++++++++++++++++++++++++++++++++++++++++++
+
+# Q-18 -: Plus One
+# Without using built-in keyword
+# n = int(input("Enter the length of number: "))
+
+# digits = list(map(int, input("Enter the number: ").split()))
+
+# carry = 1
+
+# for i in range(n - 1, -1, -1):
+#     if digits[i] == 9:
+#         digits[i] = 0
+#     else:
+#         digits[i] = digits[i] + 1
+#         carry = 0
+#         break
+
+# if carry == 1:
+#     digits.insert(0, 1)
+
+# print(*digits)
+
+
+# Using built-in keyword
+# n = int(input("Enter the length of number: "))
+
+# digits = list(map(int, input("Enter the number: ").split()))
+
+# number = int("".join(map(str, digits)))
+# number = number + 1
+
+# result = list(map(int, str(number)))
+
+# print(*result)
+
+# +++++++++++++++++++++++++++++++++++++++
