@@ -2133,3 +2133,50 @@ print(total)
 #     print(item)
 
 # ++++++++++++++++++++++++++++++++++++++++++++++++++++++
+# Q-22 -: Add Binary
+# Without using built-in keyword
+
+# a = input("Enter First Number: ").strip()
+# b = input("Enter Second Number: ").strip()
+
+# i = len(a) - 1
+# j = len(b) - 1
+
+# carry = 0
+# result = []
+
+# while i >= 0 or j >= 0 or carry > 0:
+
+#     total = carry
+
+#     if i >= 0:
+#         total += int(a[i])
+#         i -= 1
+
+#     if j >= 0:
+#         total += int(b[j])
+#         j -= 1
+
+#     result.append(str(total % 2))
+#     carry = total // 2
+
+# answer = "".join(reversed(result))
+
+# print(answer)
+
+
+# Using built-in keyword
+# a = input("Enter First Number: ").strip()
+# b = input("Enter Second Number: ").strip()
+
+# num1 = int(a, 2)
+# num2 = int(b, 2)
+
+# total = num1 + num2
+
+# result = bin(total)[2:]
+
+# print(result)
+
+
+# ++++++++++++++++++++++++++++++++++++++++
