@@ -2345,3 +2345,82 @@ print(total)
 
 
 # +++++++++++++++++++++++++++++++++++++++++++
+# Q-25 -: Combination Sum
+# Without using built-in keyword
+# def combinationSum(candidates, target):
+
+#     result = []
+#     current = []
+
+#     candidates.sort()
+
+#     def findCombinations(index, total):
+
+#         if total == target:
+#             result.append(current.copy())
+#             return
+
+#         if total > target:
+#             return
+
+#         for i in range(index, len(candidates)):
+
+#             current.append(candidates[i])
+#             findCombinations(i, total + candidates[i])
+#             current.pop()
+
+#     findCombinations(0, 0)
+
+#     return result
+
+# n = int(input("Enter number of candidates: "))
+
+# candidates = list(map(int, input("Enter candidates: ").split()))
+
+# target = int(input("Enter target: "))
+
+# result = combinationSum(candidates, target)
+
+# print("Combinations: ")
+# print(result)
+
+
+# Using built-in keyword
+# def combinationSum(candidates, target):
+#     result = []
+
+#     candidates.sort()
+
+#     def backtrack(start, current, total):
+#         if total == target:
+#             result.append(current[:])
+#             return
+
+#         if total > target:
+#             return
+
+#         for i in range(start, len(candidates)):
+#             current.append(candidates[i])
+
+#             backtrack(i, current, total + candidates[i])
+
+#             current.pop()
+
+#     backtrack(0, [], 0)
+
+#     return result
+
+
+# n = int(input("Enter number of candidates: "))
+
+# candidates = list(map(int, input("Enter candidates: ").split()))
+
+# target = int(input("Enter target: "))
+
+# result = combinationSum(candidates, target)
+
+# print("Output:")
+# print(result)
+
+
+# ++++++++++++++++++++++++++++++++++++++++++++++++
